@@ -1,0 +1,641 @@
+{
+  "schema_version": "WM10_SIZE_DATA_2",
+  "authority_mode": "LOCAL_UPLOADED_FILES",
+  "deadline_at": null,
+  "product_key": "DWJ2510204",
+  "product_folder": "DWJ2510204",
+  "size_chart_key": "DWJ2510204",
+  "seller_skus": [
+    "DWJ2510204_BKA",
+    "DWJ2510204_BLA",
+    "DWJ2510204_GJA",
+    "DWJ2510204_GRA",
+    "DWJ2510204_PUA",
+    "DWJ2510204_WEA"
+  ],
+  "version": "v03",
+  "source_unit": "IN",
+  "display_unit": "IN",
+  "conversion": "Measurement fields: IN * source_multiplier; ROUND_HALF_UP; 1 decimal. Label fields: preserved verbatim.",
+  "sources": [
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_BKA\\1.jpg",
+      "sha256": "7ECEBA086A5AF58C46B92F7919EBF56B6276DCC14EDB5C03EC78016BF26126FD",
+      "contribution": "当前 SKU 身份与编号1背景替换输入，不贡献尺码数字",
+      "actual_sha256": "7ECEBA086A5AF58C46B92F7919EBF56B6276DCC14EDB5C03EC78016BF26126FD",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_BKA\\2.jpg",
+      "sha256": "8F7B984404E2AA92D80C92D8D98CE69BCADE879B14D10B04D1CDD9808F3EB1E7",
+      "contribution": "当前 SKU 编号2背景替换输入，不贡献尺码数字",
+      "actual_sha256": "8F7B984404E2AA92D80C92D8D98CE69BCADE879B14D10B04D1CDD9808F3EB1E7",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_BKA\\3.jpg",
+      "sha256": "0E0AF4C896B3A050136076A8F540A972DD7DBA5C877A1AF3183909EFE392BEC3",
+      "contribution": "当前 SKU 编号3背景替换输入，不贡献尺码数字",
+      "actual_sha256": "0E0AF4C896B3A050136076A8F540A972DD7DBA5C877A1AF3183909EFE392BEC3",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_BKA\\4.jpg",
+      "sha256": "09B4997ED8CA41127A220FCC739AC5C8CFBF2A2133A202BEFD4DAE8DBE9A53FA",
+      "contribution": "当前 SKU 编号4背景替换输入，不贡献尺码数字",
+      "actual_sha256": "09B4997ED8CA41127A220FCC739AC5C8CFBF2A2133A202BEFD4DAE8DBE9A53FA",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_BKA\\5.jpeg",
+      "sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "contribution": "全部尺码行、字段、英寸单位与测量误差说明",
+      "actual_sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_BLA\\1.jpg",
+      "sha256": "03437439745636193E26A04EC49E63BB363B447982295BAFFDD7267F7A0E810F",
+      "contribution": "当前 SKU 身份与编号1背景替换输入，不贡献尺码数字",
+      "actual_sha256": "03437439745636193E26A04EC49E63BB363B447982295BAFFDD7267F7A0E810F",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_BLA\\2.jpg",
+      "sha256": "7E4D37D29C203198FDB27E02026CB8039ADE784D24085C3817786D8CABFF3DFB",
+      "contribution": "当前 SKU 编号2背景替换输入，不贡献尺码数字",
+      "actual_sha256": "7E4D37D29C203198FDB27E02026CB8039ADE784D24085C3817786D8CABFF3DFB",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_BLA\\3.jpg",
+      "sha256": "72710BDD7F9549EB6D41B6EBB45EA93FA2F4D61F29FECA605FFDB598947DA0C9",
+      "contribution": "当前 SKU 编号3背景替换输入，不贡献尺码数字",
+      "actual_sha256": "72710BDD7F9549EB6D41B6EBB45EA93FA2F4D61F29FECA605FFDB598947DA0C9",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_BLA\\4.jpg",
+      "sha256": "DE58248786B28BD237A2A612738D08D0D4B529FE71C7BB0F53A9A175D646DC83",
+      "contribution": "当前 SKU 编号4背景替换输入，不贡献尺码数字",
+      "actual_sha256": "DE58248786B28BD237A2A612738D08D0D4B529FE71C7BB0F53A9A175D646DC83",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_BLA\\5.jpeg",
+      "sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "contribution": "同版尺码源复核",
+      "actual_sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_GJA\\1.jpg",
+      "sha256": "8234720FC11E1F5BCA1C9FCEE833FBC31DC8311BEEE5B2D2CF300D45303608B7",
+      "contribution": "当前 SKU 身份与编号1背景替换输入，不贡献尺码数字",
+      "actual_sha256": "8234720FC11E1F5BCA1C9FCEE833FBC31DC8311BEEE5B2D2CF300D45303608B7",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_GJA\\2.jpg",
+      "sha256": "0764C514A1240B77FCE2A1CA446EE1BAB481B4EDBD6A8D8E6C6C45519FB3DDF4",
+      "contribution": "当前 SKU 编号2背景替换输入，不贡献尺码数字",
+      "actual_sha256": "0764C514A1240B77FCE2A1CA446EE1BAB481B4EDBD6A8D8E6C6C45519FB3DDF4",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_GJA\\3.jpg",
+      "sha256": "E966F16CD005235EDA9575EC4BA2858BE0A02A8656B0B7ADC8A1ECA159F1E6F8",
+      "contribution": "当前 SKU 编号3背景替换输入，不贡献尺码数字",
+      "actual_sha256": "E966F16CD005235EDA9575EC4BA2858BE0A02A8656B0B7ADC8A1ECA159F1E6F8",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_GJA\\4.jpg",
+      "sha256": "D29D42E5D659DF60EAC74A503C885F584E3CACA740351A24F261AAC6FCE2B2CC",
+      "contribution": "当前 SKU 编号4背景替换输入，不贡献尺码数字",
+      "actual_sha256": "D29D42E5D659DF60EAC74A503C885F584E3CACA740351A24F261AAC6FCE2B2CC",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_GJA\\5.jpeg",
+      "sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "contribution": "同版尺码源复核",
+      "actual_sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_GRA\\1.jpg",
+      "sha256": "5A61C1A0CE845B351C7F71CC79F157101EDEBD78C8030C233632027C5A025E66",
+      "contribution": "当前 SKU 身份与编号1背景替换输入，不贡献尺码数字",
+      "actual_sha256": "5A61C1A0CE845B351C7F71CC79F157101EDEBD78C8030C233632027C5A025E66",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_GRA\\2.jpg",
+      "sha256": "1C8FCF9E9B6A3D8E0A6D625AA727D27447565806CE1B4CB2805312708492EDBA",
+      "contribution": "当前 SKU 编号2背景替换输入，不贡献尺码数字",
+      "actual_sha256": "1C8FCF9E9B6A3D8E0A6D625AA727D27447565806CE1B4CB2805312708492EDBA",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_GRA\\3.jpg",
+      "sha256": "612CFD18B73D1EA07DD01F5DF71A5467BCC81EBA14BDB7F790089BB31FF2367E",
+      "contribution": "当前 SKU 编号3背景替换输入，不贡献尺码数字",
+      "actual_sha256": "612CFD18B73D1EA07DD01F5DF71A5467BCC81EBA14BDB7F790089BB31FF2367E",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_GRA\\4.jpg",
+      "sha256": "526FFDAE3D76F1EA404D65B5E5DD4BDC9CAD2C03AEB390F3F176D68177428664",
+      "contribution": "当前 SKU 编号4背景替换输入，不贡献尺码数字",
+      "actual_sha256": "526FFDAE3D76F1EA404D65B5E5DD4BDC9CAD2C03AEB390F3F176D68177428664",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_GRA\\5.jpeg",
+      "sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "contribution": "同版尺码源复核",
+      "actual_sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_PUA\\1.jpg",
+      "sha256": "1F2BF36793A58E7E2E0618D74AC51C70FCD9C903796881EC70D30900846BFE1D",
+      "contribution": "当前 SKU 身份与编号1背景替换输入，不贡献尺码数字",
+      "actual_sha256": "1F2BF36793A58E7E2E0618D74AC51C70FCD9C903796881EC70D30900846BFE1D",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_PUA\\2.jpg",
+      "sha256": "57793F92FC9935B432D823695FB3AE00B2EF0BFE59DF18ED92032733D8F6633C",
+      "contribution": "当前 SKU 编号2背景替换输入，不贡献尺码数字",
+      "actual_sha256": "57793F92FC9935B432D823695FB3AE00B2EF0BFE59DF18ED92032733D8F6633C",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_PUA\\3.jpg",
+      "sha256": "891AACAC2B4DAF8C300407E81FEA4A97DC518C92EA74C1BEBD734F113C886693",
+      "contribution": "当前 SKU 编号3背景替换输入，不贡献尺码数字",
+      "actual_sha256": "891AACAC2B4DAF8C300407E81FEA4A97DC518C92EA74C1BEBD734F113C886693",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_PUA\\4.jpg",
+      "sha256": "1389D063672FEE60850F8416A65579D29E380C1B2E7598E256B6559624005DB7",
+      "contribution": "当前 SKU 编号4背景替换输入，不贡献尺码数字",
+      "actual_sha256": "1389D063672FEE60850F8416A65579D29E380C1B2E7598E256B6559624005DB7",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_PUA\\5.jpeg",
+      "sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "contribution": "同版尺码源复核",
+      "actual_sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_WEA\\1.jpg",
+      "sha256": "9939C4D2731237834595572CF55DEF64A98800E9C95E05E306B2F9A1EFCC05AD",
+      "contribution": "当前 SKU 身份与编号1背景替换输入，不贡献尺码数字",
+      "actual_sha256": "9939C4D2731237834595572CF55DEF64A98800E9C95E05E306B2F9A1EFCC05AD",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_WEA\\2.jpg",
+      "sha256": "CEB7CDA7476FA6C1216D61F51BBD6BB623CB634456147748E8D61421AE32F208",
+      "contribution": "当前 SKU 编号2背景替换输入，不贡献尺码数字",
+      "actual_sha256": "CEB7CDA7476FA6C1216D61F51BBD6BB623CB634456147748E8D61421AE32F208",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_WEA\\3.jpg",
+      "sha256": "540D018A1564C572437969ECB753A467A2832C4EBCAD77469EDA440876051DA2",
+      "contribution": "当前 SKU 编号3背景替换输入，不贡献尺码数字",
+      "actual_sha256": "540D018A1564C572437969ECB753A467A2832C4EBCAD77469EDA440876051DA2",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_WEA\\4.jpg",
+      "sha256": "2A3A816780FDAE6CBF1209290605FDD8432CAE2C2194A2022EA7F4C7B89FAC55",
+      "contribution": "当前 SKU 编号4背景替换输入，不贡献尺码数字",
+      "actual_sha256": "2A3A816780FDAE6CBF1209290605FDD8432CAE2C2194A2022EA7F4C7B89FAC55",
+      "status": "PASS"
+    },
+    {
+      "path": "D:\\总·图片\\芊麦\\上架图片-new\\上架图片\\Tops & Tees\\DWJ2510204\\DWJ2510204_WEA\\5.jpeg",
+      "sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "contribution": "同版尺码源复核",
+      "actual_sha256": "67D51AA7EFDB5C4EBF45F68E5E7708E75D6B3D15C077DA89F20248DF3E02304C",
+      "status": "PASS"
+    }
+  ],
+  "ocr_pass_1": {
+    "sizes": [
+      "1XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "fields": [
+      "garment_length",
+      "bust",
+      "shoulder",
+      "sleeve_length"
+    ],
+    "values": [
+      [
+        "27.55",
+        "38.58",
+        "16.53",
+        "8.66"
+      ],
+      [
+        "28.03",
+        "41.33",
+        "17.24",
+        "8.94"
+      ],
+      [
+        "28.50",
+        "44.09",
+        "17.95",
+        "9.21"
+      ],
+      [
+        "28.97",
+        "46.85",
+        "18.66",
+        "9.49"
+      ],
+      [
+        "29.44",
+        "49.60",
+        "19.37",
+        "9.76"
+      ]
+    ]
+  },
+  "ocr_pass_2": {
+    "sizes": [
+      "1XL",
+      "2XL",
+      "3XL",
+      "4XL",
+      "5XL"
+    ],
+    "fields": [
+      "garment_length",
+      "bust",
+      "shoulder",
+      "sleeve_length"
+    ],
+    "values": [
+      [
+        "27.55",
+        "38.58",
+        "16.53",
+        "8.66"
+      ],
+      [
+        "28.03",
+        "41.33",
+        "17.24",
+        "8.94"
+      ],
+      [
+        "28.50",
+        "44.09",
+        "17.95",
+        "9.21"
+      ],
+      [
+        "28.97",
+        "46.85",
+        "18.66",
+        "9.49"
+      ],
+      [
+        "29.44",
+        "49.60",
+        "19.37",
+        "9.76"
+      ]
+    ]
+  },
+  "ocr_comparison": "PASS_IDENTICAL",
+  "display_fields": [
+    {
+      "key": "garment_length",
+      "header": "Garment\nLength",
+      "source_label": "LENGTH",
+      "source_multiplier": 1,
+      "values_source": [
+        "27.55",
+        "28.03",
+        "28.50",
+        "28.97",
+        "29.44"
+      ]
+    },
+    {
+      "key": "bust",
+      "header": "Bust",
+      "source_label": "BUST",
+      "source_multiplier": 1,
+      "values_source": [
+        "38.58",
+        "41.33",
+        "44.09",
+        "46.85",
+        "49.60"
+      ]
+    },
+    {
+      "key": "shoulder",
+      "header": "Shoulder",
+      "source_label": "SHOULDE",
+      "source_multiplier": 1,
+      "values_source": [
+        "16.53",
+        "17.24",
+        "17.95",
+        "18.66",
+        "19.37"
+      ]
+    },
+    {
+      "key": "sleeve_length",
+      "header": "Sleeve\nLength",
+      "source_label": "SLEEVE",
+      "source_multiplier": 1,
+      "values_source": [
+        "8.66",
+        "8.94",
+        "9.21",
+        "9.49",
+        "9.76"
+      ]
+    }
+  ],
+  "chart_groups": [
+    {
+      "sequence": 1,
+      "label": "Complete Chart",
+      "field_keys": [
+        "garment_length",
+        "bust",
+        "shoulder",
+        "sleeve_length"
+      ]
+    }
+  ],
+  "excluded_fields": [
+    {
+      "source_label": "Please allow 1-2% differs due to manual measurement",
+      "reason": "这是测量误差说明，不是商品尺寸数字；若当作数值字段会误导顾客"
+    }
+  ],
+  "rows": [
+    {
+      "size": "1XL",
+      "values": {
+        "garment_length": {
+          "value_kind": "measurement",
+          "source_value": "27.55",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "27.55",
+          "normalized_full_value_cm": null,
+          "display_value": "27.6",
+          "display_inches": "27.6"
+        },
+        "bust": {
+          "value_kind": "measurement",
+          "source_value": "38.58",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "38.58",
+          "normalized_full_value_cm": null,
+          "display_value": "38.6",
+          "display_inches": "38.6"
+        },
+        "shoulder": {
+          "value_kind": "measurement",
+          "source_value": "16.53",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "16.53",
+          "normalized_full_value_cm": null,
+          "display_value": "16.5",
+          "display_inches": "16.5"
+        },
+        "sleeve_length": {
+          "value_kind": "measurement",
+          "source_value": "8.66",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "8.66",
+          "normalized_full_value_cm": null,
+          "display_value": "8.7",
+          "display_inches": "8.7"
+        }
+      }
+    },
+    {
+      "size": "2XL",
+      "values": {
+        "garment_length": {
+          "value_kind": "measurement",
+          "source_value": "28.03",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "28.03",
+          "normalized_full_value_cm": null,
+          "display_value": "28.0",
+          "display_inches": "28.0"
+        },
+        "bust": {
+          "value_kind": "measurement",
+          "source_value": "41.33",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "41.33",
+          "normalized_full_value_cm": null,
+          "display_value": "41.3",
+          "display_inches": "41.3"
+        },
+        "shoulder": {
+          "value_kind": "measurement",
+          "source_value": "17.24",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "17.24",
+          "normalized_full_value_cm": null,
+          "display_value": "17.2",
+          "display_inches": "17.2"
+        },
+        "sleeve_length": {
+          "value_kind": "measurement",
+          "source_value": "8.94",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "8.94",
+          "normalized_full_value_cm": null,
+          "display_value": "8.9",
+          "display_inches": "8.9"
+        }
+      }
+    },
+    {
+      "size": "3XL",
+      "values": {
+        "garment_length": {
+          "value_kind": "measurement",
+          "source_value": "28.50",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "28.50",
+          "normalized_full_value_cm": null,
+          "display_value": "28.5",
+          "display_inches": "28.5"
+        },
+        "bust": {
+          "value_kind": "measurement",
+          "source_value": "44.09",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "44.09",
+          "normalized_full_value_cm": null,
+          "display_value": "44.1",
+          "display_inches": "44.1"
+        },
+        "shoulder": {
+          "value_kind": "measurement",
+          "source_value": "17.95",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "17.95",
+          "normalized_full_value_cm": null,
+          "display_value": "18.0",
+          "display_inches": "18.0"
+        },
+        "sleeve_length": {
+          "value_kind": "measurement",
+          "source_value": "9.21",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "9.21",
+          "normalized_full_value_cm": null,
+          "display_value": "9.2",
+          "display_inches": "9.2"
+        }
+      }
+    },
+    {
+      "size": "4XL",
+      "values": {
+        "garment_length": {
+          "value_kind": "measurement",
+          "source_value": "28.97",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "28.97",
+          "normalized_full_value_cm": null,
+          "display_value": "29.0",
+          "display_inches": "29.0"
+        },
+        "bust": {
+          "value_kind": "measurement",
+          "source_value": "46.85",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "46.85",
+          "normalized_full_value_cm": null,
+          "display_value": "46.9",
+          "display_inches": "46.9"
+        },
+        "shoulder": {
+          "value_kind": "measurement",
+          "source_value": "18.66",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "18.66",
+          "normalized_full_value_cm": null,
+          "display_value": "18.7",
+          "display_inches": "18.7"
+        },
+        "sleeve_length": {
+          "value_kind": "measurement",
+          "source_value": "9.49",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "9.49",
+          "normalized_full_value_cm": null,
+          "display_value": "9.5",
+          "display_inches": "9.5"
+        }
+      }
+    },
+    {
+      "size": "5XL",
+      "values": {
+        "garment_length": {
+          "value_kind": "measurement",
+          "source_value": "29.44",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "29.44",
+          "normalized_full_value_cm": null,
+          "display_value": "29.4",
+          "display_inches": "29.4"
+        },
+        "bust": {
+          "value_kind": "measurement",
+          "source_value": "49.60",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "49.60",
+          "normalized_full_value_cm": null,
+          "display_value": "49.6",
+          "display_inches": "49.6"
+        },
+        "shoulder": {
+          "value_kind": "measurement",
+          "source_value": "19.37",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "19.37",
+          "normalized_full_value_cm": null,
+          "display_value": "19.4",
+          "display_inches": "19.4"
+        },
+        "sleeve_length": {
+          "value_kind": "measurement",
+          "source_value": "9.76",
+          "source_unit": "IN",
+          "source_multiplier": 1,
+          "normalized_full_value": "9.76",
+          "normalized_full_value_cm": null,
+          "display_value": "9.8",
+          "display_inches": "9.8"
+        }
+      }
+    }
+  ],
+  "supplementary_tables": [],
+  "visual_role": "DECORATIVE_USER_SUPPLIED_BACKGROUND",
+  "created_at": "2026-11-30T10:47:33.735304+00:00",
+  "task_template_override": {
+    "confirmed_by_user": true,
+    "confirmed_date": "2026-11-30",
+    "reference": {
+      "path": "C:\\Users\\huawei\\AppData\\Local\\Temp\\codex-clipboard-f11f29b3-2bd3-4de4-a183-81fc85f436a6.jpg",
+      "sha256": "8FC5F738874829AFC7F9E7FC13F2448E5C4BAD5425030B2CD1F93E4962806C43"
+    },
+    "canvas": [
+      2048,
+      2048
+    ]
+  }
+}
