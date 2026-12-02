@@ -1,8 +1,8 @@
 {
   "product_key": "DWJ2510204",
-  "sku_count": 6,
+  "sku_count": 7,
   "images_per_sku": 5,
-  "total_product_images": 30,
+  "total_product_images": 35,
   "requirements": {
     "format": "JPEG",
     "aspect_ratio": "1:1",
@@ -378,6 +378,68 @@
       "sha256": "B5B99AD8D0B941F837F84680EAA232C2D7F10EA9FE1D7F0F91BB77FB193B3E0B",
       "qc_pass": true,
       "size_chart_copy_matches_formal": true
+    },
+    {
+      "sku": "DWJ2510204_RDA",
+      "number": 1,
+      "path": "DWJ2510204_RDA/1.jpg",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 2048,
+      "height": 2048,
+      "aspect_ratio": "1:1",
+      "sha256": "0EC61874FB5D87B8B6E3C04BEAFB2EC587B1B6617AC887FB328A60F57A297327",
+      "qc_pass": true
+    },
+    {
+      "sku": "DWJ2510204_RDA",
+      "number": 2,
+      "path": "DWJ2510204_RDA/2.jpg",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 2048,
+      "height": 2048,
+      "aspect_ratio": "1:1",
+      "sha256": "2C2D8C6BEFE8D1F2A9A1B970CF35F7BD0564242C535AA92F603E9D07D4A39F00",
+      "qc_pass": true
+    },
+    {
+      "sku": "DWJ2510204_RDA",
+      "number": 3,
+      "path": "DWJ2510204_RDA/3.jpg",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 2048,
+      "height": 2048,
+      "aspect_ratio": "1:1",
+      "sha256": "A25BFB7D45E2B92BA6A454550F13949696369C464478A6C479C1CDA6140E3127",
+      "qc_pass": true
+    },
+    {
+      "sku": "DWJ2510204_RDA",
+      "number": 4,
+      "path": "DWJ2510204_RDA/4.jpg",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 2048,
+      "height": 2048,
+      "aspect_ratio": "1:1",
+      "sha256": "98861F00D9F0CE1036390B33E9C716E0BF3C45063C6DB0D4587F00B8EDEA6F05",
+      "qc_pass": true
+    },
+    {
+      "sku": "DWJ2510204_RDA",
+      "number": 5,
+      "path": "DWJ2510204_RDA/5.jpg",
+      "format": "JPEG",
+      "mode": "RGB",
+      "width": 2048,
+      "height": 2048,
+      "aspect_ratio": "1:1",
+      "sha256": "4FBB198169B84AD5693AC7A9F0E1541341B1CD8207B0E1191B71A2A989DBF8CC",
+      "qc_pass": true,
+      "size_chart_copy_matches_formal": true,
+      "size_chart_version": "v01"
     }
   ],
   "preview_files": [
@@ -386,6 +448,16 @@
     "PREVIEWS/DWJ2510204_GJA__PREVIEW.jpg",
     "PREVIEWS/DWJ2510204_GRA__PREVIEW.jpg",
     "PREVIEWS/DWJ2510204_PUA__PREVIEW.jpg",
+    "PREVIEWS/DWJ2510204_RDA__PREVIEW.jpg",
     "PREVIEWS/DWJ2510204_WEA__PREVIEW.jpg"
-  ]
+  ],
+  "size_chart_version_by_sku": {
+    "DWJ2510204_BKA": "v03",
+    "DWJ2510204_BLA": "v03",
+    "DWJ2510204_GJA": "v03",
+    "DWJ2510204_GRA": "v03",
+    "DWJ2510204_PUA": "v03",
+    "DWJ2510204_WEA": "v03",
+    "DWJ2510204_RDA": "v01"
+  }
 }
